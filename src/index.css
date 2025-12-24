@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+  /* Colors */
+  /* Primary */
+  --blue-500: #4f7df3ff;
+
+  /* Secondary */
+  --blue-200: #c2d3ffff;
+  --red-400: #ff5263ff;
+
+  /* Neutral */
+  --gray-400: #969696ff;
+  --blue-950: #151f29ff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Libre Franklin', sans-serif
+}
+
+/* Flex */
+
+.d-flex {
+  display: flex;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.align-i-center {
+  align-items: center;
+}
+
+.just-c-center {
+  justify-content: center;
+}
+
+/* Gaps */
+
+.gap-1r {
+  gap: 1rem;
+}
+
+.gap-2r {
+  gap: 2rem;
+}
+
+.gap-2-5r {
+  gap: 2.5rem;
+}
+
+/* Colors */
+
+.color-w {
+  color: #fff;
+}
+
+.color-gray-400 {
+  color: var(--gray-400);
+}
+
+.color-blue-950 {
+  color: var(--blue-950);
+}
+
+.color-blue-500 {
+  color: var(--blue-500);
+}
+
+.color-red-400 {
+  color: var(--red-400);
+}
+
+/* Background-colors */
+
+.bg-blue-500 {
+  background-color: var(--blue-500);
+}
+
+/* Typography */
+
+.text-center {
+  text-align: center;
+}
+
+.font-w-300 {
+  font-weight: 300;
+}
+
+.font-w-600 {
+  font-weight: 600;
+}
+
+.font-w-700 {
+  font-weight: 700;
+}
+
+.font-s-big {
+  font-size: clamp(1.5rem, 4vw, 3rem);
+}
+
+.font-s-14 {
+  font-size: 14px;
+}
+
+.font-s-1r {
+  font-size: 1rem;
+}
+
+/* Paddings */
+
+.pad-05r {
+  padding: 0.5rem;
+}
+
+.pad-1r {
+  padding: 1rem;
+}
+
+.pad-1-2-5r {
+  padding: 1rem 2.5rem;
+}
+
+/* Positions */
+
+.pos-r {
+  position: relative;
+}
+
+.pos-a {
+  position: absolute;
+}
+
+/* Other */
+
+.cursor-p {
+  cursor: pointer;
+}
+
+.tr-a-03s-ea {
+  transition: all 0.3s ease;
+}
+
+.width-100 {
+  width: 100%;
+}
+
+.bor-1-s-gray-400 {
+  border: 1px solid var(--gray-400);
+}
+
+.bor-rad-50p {
+  border-radius: 50%;
+}
+
+.bor-rad-30 {
+  border-radius: 30px;
+}
+
+.box-shadow-blue-200 {
+  box-shadow: 0px 7px 5px var(--blue-200);
+}
+
+body {
+  min-height: 100vh;
+  padding: clamp(1.5rem, 6vw, 5rem);
+}
+
+button {
+  border: none;
+}
+
+input {
+  outline: none;
+}

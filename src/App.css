@@ -1,0 +1,66 @@
+.hero {
+  width: 65%;
+}
+
+.email-input {
+  width: 22rem;
+  caret-color: var(--gray-400);
+  position: relative;
+}
+
+.email-input.error {
+  border: 1px solid var(--red-400);
+}
+
+.error-message {
+  bottom: -40%;
+  left: 1.5rem;
+  opacity: 0;
+  transform: translateY(-1rem);
+}
+
+.error-message.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.social-link:hover {
+  background-color: var(--blue-500);
+  border-color: var(--blue-500);
+}
+
+.social-link:hover i {
+  color: #fff;
+}
+
+.notify-btn:hover {
+  background-color: rgba(79, 125, 243, 0.7);
+}
+
+@media (max-width: 500px) {
+  .flex-column-mob {
+    flex-direction: column;
+  }
+
+  .hero {
+    width: 100%;
+  }
+
+  .gap-1r {
+    gap: 2rem;
+  }
+
+  .gap-2-5r {
+    gap: 4rem;
+  }
+
+  h2 {
+    font-size: 1rem;
+  }
+
+  .error-message {
+    top: 3.7rem;
+    left: 4em;
+  }
+
+}
